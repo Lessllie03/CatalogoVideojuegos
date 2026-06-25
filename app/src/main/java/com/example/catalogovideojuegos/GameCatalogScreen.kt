@@ -49,7 +49,7 @@ fun GameCatalogScreen() {
                 title = {
                     Text(
                         "CATALOGO_DE_VIDEOJUEGOS//",
-                        fontFamily = FontFamily.Monospace, 
+                        fontFamily = FontFamily.Monospace,
                         fontWeight = FontWeight.Black,
                         color = NeonYellow
                     )
